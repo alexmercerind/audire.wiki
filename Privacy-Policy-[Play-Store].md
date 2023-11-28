@@ -12,7 +12,7 @@ To record the audio for music identification.
 
 #### Internet
 
-To communicate with API for music identification.
+To communicate with the API for music identification.
 
 ### Contact
 
