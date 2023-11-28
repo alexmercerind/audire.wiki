@@ -24,4 +24,4 @@ This privacy policy may be changed in future, as felt necessary. You are free to
 
 <hr>
 
-This privacy policy was last modified on November 21, 2023.
+This privacy policy was last modified on November 28, 2023.
